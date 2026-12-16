@@ -24,6 +24,6 @@
     "@fontsource/anton": "^5.3.0",
     "@fontsource/barlow-condensed": "^5.3.0",
     "@fontsource/limelight": "^5.3.0",
-    "madness-engine": "github:h1ddenpr0cess20/madness-engine#200d5e42cb545492b40c99976511562ffe493664"
+    "madness-engine": "github:h1ddenpr0cess20/madness-engine#6134baa65d7915ccd29e803d45ccd44f554257af"
   }
 }
