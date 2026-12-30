@@ -1,6 +1,6 @@
-import { digger } from 'madness-engine/venue/dig';
+import { digger } from 'madness-classics/venue/dig';
 import { Venue } from '../venue.js';
-import { barred, branch, center, facingRot, flat, toBack, wallTile, wash } from 'madness-engine/venue/helpers';
+import { barred, branch, center, facingRot, flat, toBack, wallTile, wash } from 'madness-classics/venue/helpers';
 
 /**
  * Scene 10: The Premiere. The last night of the shoot, and the first night

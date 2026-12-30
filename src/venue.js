@@ -1,6 +1,6 @@
-import { Venue as Base } from 'madness-engine/venue/venue';
+import { Venue as Base } from 'madness-classics/venue/venue';
 
-export * from 'madness-engine/venue/venue';
+export * from 'madness-classics/venue/venue';
 
 /** The studio's venue: the engine's, with this game's names for what lies about on a set. */
 export class Venue extends Base {

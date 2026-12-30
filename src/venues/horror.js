@@ -1,6 +1,6 @@
-import { digger } from 'madness-engine/venue/dig';
+import { digger } from 'madness-classics/venue/dig';
 import { Venue } from '../venue.js';
-import { across, backTile, barred, branch, center, flat, toBack, wallTile, wash } from 'madness-engine/venue/helpers';
+import { across, backTile, barred, branch, center, flat, toBack, wallTile, wash } from 'madness-classics/venue/helpers';
 
 /**
  * Scene 6: The Horror Picture. The haunted house on Stage 13, every bit of

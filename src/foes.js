@@ -1,6 +1,6 @@
 import { CAST } from './models/cast/index.js';
 import { isBaked, ready } from './models/library.js';
-import { createFoeMeshes } from 'madness-engine/venue/foemesh';
+import { createFoeMeshes } from 'madness-classics/venue/foemesh';
 
 /**
  * Who is in the way: the annoying people you find on a film set, and in the
@@ -65,7 +65,7 @@ export const FOES = Object.freeze({
   mogul: { name: 'The Mogul', blurb: 'Owns the studio, the lot and the rights to your face. Stamps.', move: 'walk', toughness: 10, power: 12, hype: 1500, radius: 1.04, speed: 1.6, boss: true, hp: 70, tactic: 'stomp' },
 });
 
-export { BOARD_DETAIL, FLIGHT, KNOCKED_OUT, STRIKE } from 'madness-engine/venue/foemesh';
+export { BOARD_DETAIL, FLIGHT, KNOCKED_OUT, STRIKE } from 'madness-classics/venue/foemesh';
 
 /** A foe to look at: the engine's mesh, with this game's roster and cast. */
 export const { createFoeMesh } = createFoeMeshes({ foes: FOES, cast: CAST, isBaked, ready });
