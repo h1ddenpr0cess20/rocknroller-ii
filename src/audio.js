@@ -1,5 +1,5 @@
-import { createAudio as createSound, finite, NOTE } from 'madness-engine/audio';
-import { createBand, THEMES } from 'madness-engine/music/band.rocknroller-ii';
+import { createAudio as createSound, finite, NOTE } from 'madness-classics/audio';
+import { createBand, THEMES } from 'madness-classics/music/band.rocknroller-ii';
 
 /**
  * Every sound, made on the spot with Web Audio — no samples. Rock rolling is
@@ -10,7 +10,7 @@ import { createBand, THEMES } from 'madness-engine/music/band.rocknroller-ii';
  * film leader counts each scene in, and the crew cheers a wrap. The score
  * (the engine's `music/band`) plays under it all, and keeps the time.
  *
- * It is all made on the engine's sound (`madness-engine/audio`). Nothing can
+ * It is all made on the engine's sound (`madness-classics/audio`). Nothing can
  * play until the page has had a click or a key (browsers insist), so `wake()`
  * is called on the first one.
  */

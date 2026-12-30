@@ -1,7 +1,7 @@
-import { bill } from 'madness-engine/textures/venue';
-import { createExit as exit } from 'madness-engine/venue/scenery';
+import { bill } from 'madness-classics/textures/venue';
+import { createExit as exit } from 'madness-classics/venue/scenery';
 
-export { createVenueMeshes } from 'madness-engine/venue/scenery';
+export { createVenueMeshes } from 'madness-classics/venue/scenery';
 
 // The studio's posters: the pictures it has made, and the one Rock is making, coming soon.
 bill({
