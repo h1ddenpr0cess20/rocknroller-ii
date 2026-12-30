@@ -1,6 +1,6 @@
-import { digger } from 'madness-engine/venue/dig';
+import { digger } from 'madness-classics/venue/dig';
 import { Venue } from '../venue.js';
-import { across, backTile, barred, flat, pick, toBack, wallTile } from 'madness-engine/venue/helpers';
+import { across, backTile, barred, flat, pick, toBack, wallTile } from 'madness-classics/venue/helpers';
 
 /**
  * Reel 1: The Casting Call. Where Rock starts: the studio's casting office,

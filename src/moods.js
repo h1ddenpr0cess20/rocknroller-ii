@@ -1,13 +1,13 @@
-import action from 'madness-engine/moods/action';
-import backlot from 'madness-engine/moods/backlot';
-import casting from 'madness-engine/moods/casting';
-import horror from 'madness-engine/moods/horror';
-import musical from 'madness-engine/moods/musical';
-import noir from 'madness-engine/moods/noir';
-import pirate from 'madness-engine/moods/pirate';
-import premiere from 'madness-engine/moods/premiere';
-import scifi from 'madness-engine/moods/scifi';
-import western from 'madness-engine/moods/western';
+import action from 'madness-classics/moods/action';
+import backlot from 'madness-classics/moods/backlot';
+import casting from 'madness-classics/moods/casting';
+import horror from 'madness-classics/moods/horror';
+import musical from 'madness-classics/moods/musical';
+import noir from 'madness-classics/moods/noir';
+import pirate from 'madness-classics/moods/pirate';
+import premiere from 'madness-classics/moods/premiere';
+import scifi from 'madness-classics/moods/scifi';
+import western from 'madness-classics/moods/western';
 
 /**
  * Each set's mood, in the order of the shoot (`venues/index.js`): its
